@@ -57,7 +57,7 @@ stegPE/
 
 ```bash
 # Clone the repository
-git clone https://github.com/[your-username]/stegPE.git
+git clone https://github.com/Dynamic-prakriti/stegPE.git
 cd stegPE
 
 # Create virtual environment
